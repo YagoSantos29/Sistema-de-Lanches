@@ -1,0 +1,49 @@
+body{
+  background-image:url(ChatGPT\ Image\ 2\ de\ set.\ de\ 2025\,\ 09_22_20.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  
+}
+
+
+
+.tt{
+  width: 15%;
+  margin-left: 40%;
+  
+  
+
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin: 15px auto;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  width: 400px;
+}
+
+input {
+  padding: 8px;
+  margin: 5px;
+}
+
+button {
+  padding: 8px 15px;
+  margin: 5px;
+  cursor: pointer;
+  border: none;
+  background: #0b56eb;
+  color: white;
+  border-radius: 6px;
+}
+
+button:hover {
+  background: #0b56eb;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}

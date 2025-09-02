@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema de Fichas do Lanche</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+  <img class="tt" src ="ChatGPT Image 2 de set. de 2025, 09_30_20.png" alt="">
+  
+
+  <div class="card">
+    <h2>Cadastrar Aluno</h2>
+    <input type="text" id="nomeAluno" placeholder="Nome do aluno">
+    <button onclick="cadastrarAluno()">Cadastrar</button>
+  </div>
+
+  <div class="card">
+    <h2>Alunos Cadastrados</h2>
+    <ul id="listaAlunos"></ul>
+  </div>
+
+  <div class="card">
+    <h2>Gerenciar Fichas</h2>
+    <p>Fichas restantes: <span id="fichasRestantes">20</span></p>
+    <button onclick="distribuirFicha()">Dar Ficha</button>
+    <button onclick="sortearFichas()">Sortear Fichas Restantes</button>
+  </div>
+
+  <div class="card">
+    <h2>Alunos com Fichas</h2>
+    <ul id="alunosComFichas"></ul>
+  </div>
+
+  <script src="script.js"></script>
+
+
+</body>
+</html>
